@@ -1,0 +1,10 @@
+public class Asha{
+    Asha(int a, int b){
+        System.out.println(c = a + b);
+        return c;
+    }
+    public static void main(String[] args){
+        Asha s = new Asha(20,30);
+    }
+
+}

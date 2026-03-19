@@ -1,0 +1,13 @@
+public class Asha{
+    int a = 10;
+    int b = 50;
+    int c;
+    void add(a,b){
+        System.out.println(c = a + b); 
+    }
+    public static void main(String[] args){
+        Asha s = new Asha();
+        s.add(a,b);
+    }
+
+}

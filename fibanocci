@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class Asha{
+    public static void main(String[] args){
+        Scanner read = new Scanner(System.in);
+        System.out.println("Enter num:");
+        int num = read.nextInt();
+        int a = 0; int b = 1; int next;
+        int sum = 0;
+        for(int i=1; i<=num; i++){
+            next = a+b;
+            a = b;
+            b= next;
+            sum+=a;
+
+        }
+        System.out.println(sum);
+    }
+}

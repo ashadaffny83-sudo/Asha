@@ -1,0 +1,22 @@
+import java.util.StringTokenizer;
+public class Asha{
+    public static void main(String[] args){
+        StringTokenizer st1 = new StringTokenizer("My name is Asha");
+         while(st1.hasMoreTokens()){
+            System.out.println(st1.nextToken());
+        }
+        StringTokenizer st2 = new StringTokenizer("My name is, Asha");
+         while(st2.hasMoreTokens()){
+            System.out.println(st2.nextToken());
+        }
+        StringTokenizer st3 = new StringTokenizer("My name is", " ");
+         while(st3.hasMoreTokens()){
+            System.out.println(st3.nextToken());
+        }
+        StringTokenizer st4 = new StringTokenizer("Hello everyone i am a java developer", " ");
+         while(st4.hasMoreTokens()){
+            System.out.println(st4.nextToken());
+        }
+    
+    }
+}

@@ -1,0 +1,10 @@
+import java.util.Arrays;
+public class Asha{
+    public static void main(String[] args){
+        int[] arr = {20,50,30,100,70};
+        Arrays.sort(arr);
+        System.out.printf(Arrays.toString(arr));
+    }
+}
+
+

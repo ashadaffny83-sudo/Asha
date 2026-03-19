@@ -1,0 +1,12 @@
+public class Asha{
+    public static void main(String[] args){
+        String studentname = "Asha";
+        int studentage = 20;
+        int tamilmark = 85;
+        int englishmark = 90;
+        int height = 152;
+        System.out.println(height);
+    }
+}
+        
+        

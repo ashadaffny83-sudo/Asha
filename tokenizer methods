@@ -1,0 +1,27 @@
+import java.util.StringTokenizer;
+public class Asha{
+    public static void main(String[] args){
+        StringTokenizer st1 = new StringTokenizer("Java, python, c++, javascript", "|");
+        while(st1.hasMoreTokens()){
+        System.out.println(st1.nextToken());
+        }
+        StringTokenizer st2 = new StringTokenizer("HTML, CSS, JAvascript, React", True);
+        while(st2.hasMoreTokens()){
+        System.out.println(st2.nextToken());
+        }
+        StringTokenizer st3 = new StringTokenizer("Java, python, C++, Javascript");
+        while(st3.hasMoreTokens()){
+        System.out.println(st3.nextToken());
+        }
+        StringTokenizer st4 = new StringTokenizer("My name is Asha");
+        while(st4.hasMoreElements()){
+        System.out.println(st4.nextToken());
+        }
+        String mydelim = ":";
+        String mystr = "I: LOVE: JAVA: PROGRAMMING:LANGUAGE ";
+        StringTokenizer st= new StringTokenizer(mystr, mydelim);
+        int count = st.countTokens();
+        for (int i = 0; i<count; i++);
+        System.out.println("Token at ("+ i +")" + st.nextToken());
+    }
+}

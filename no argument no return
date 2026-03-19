@@ -1,0 +1,11 @@
+public class Asha{
+    void msg(){
+        System.out.println("Instance method");
+    }
+    public static void main(String[] args){
+        Asha t = new Asha(System.in);
+        t.msg();
+    }   
+}
+
+

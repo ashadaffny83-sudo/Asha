@@ -1,0 +1,20 @@
+import java.util.StringTokenizer;
+public class Asha{
+    public static void main(String[] args){
+        StringTokenizer st = new StringTokenizer("Hellow All, Welcome, to java");
+         while(st.hasMoreTokens()){
+            System.out.println(st.nextToken());
+
+        }
+        StringTokenizer sb = new StringTokenizer("I Love: Java: Code", ":");
+        while(sb.hasMoreTokens()){
+            System.out.println(sb.nextToken());
+
+        }
+        StringTokenizer sa= new StringTokenizer("Java programming language", " ", true);
+        while(sa.hasMoreTokens()){
+            System.out.println(sa.nextToken());
+
+        }
+    }
+}

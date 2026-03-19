@@ -1,0 +1,24 @@
+public class Asha{
+    public static void main(String[] args){
+        StringBuffer sb = new StringBuffer("java");
+        sb.insert(4,"developer");
+        System.out.println(sb);
+        StringBuffer ab = new StringBuffer("java programming");
+        ab.replace(5,16,"developer");
+        System.out.println(ab);
+        StringBuffer cb = new StringBuffer("java developer");
+        cb.delete(5,13);
+        System.out.println(cb);
+        StringBuffer a = new StringBuffer("java");
+        a.append("programming");
+        System.out.println(a);
+        StringBuffer z = new StringBuffer("java developer");
+        z.reverse();
+        System.out.println(z);
+        StringBuffer y = new StringBuffer("java developer");
+        y.length();
+        System.out.println(y);
+    }
+}
+
+

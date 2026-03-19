@@ -1,0 +1,18 @@
+import java.util.Scanner;
+public class Asha{
+    public static void main(String[] args){
+        Scanner read = new Scanner(System.in);
+        System.out.println("Msg:");
+        String msg = read.nextLine();
+        int i=0;
+        while(i<msg.length()){
+            if(msg.charAt(i)=='j'){
+            System.out.println(msg.charAt(i));
+            }
+            i++; 
+        }
+    }
+}
+
+
+

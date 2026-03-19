@@ -1,0 +1,11 @@
+public class Asha{
+    int square (int num){
+        return num*num;
+    }
+    public static void main(String[] args){
+        Asha s = new Asha();
+        int squareofnumber = s.square(20);
+        System.out.println("Square of number:" + squareofnumber);
+    }
+
+}

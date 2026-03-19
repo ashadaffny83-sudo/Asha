@@ -1,0 +1,11 @@
+public class Asha{
+    public static void main(String[] args){
+        int amount = 10000;
+        do{
+            System.out.println(amount);
+            amount = amount-1000;
+        }
+        while ( amount >= 0);
+        System.out.println("Statement after do while");
+    }
+}

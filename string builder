@@ -1,0 +1,22 @@
+public class Asha{
+    public static void main(String[] args){
+        StringBuilder sb = new StringBuilder("java");
+        sb.insert(4,"developer");
+        System.out.println(sb);
+        StringBuilder cb = new StringBuilder ("java developer");
+        cb.delete(5,13);
+        System.out.println(cb);
+        StringBuilder  a = new StringBuilder ("java");
+        a.append("programming");
+        System.out.println(a);
+        StringBuilder  z = new StringBuilder ("java developer");
+        z.reverse();
+        System.out.println(z);
+        StringBuilder  y = new StringBuilder ("java developer");
+        System.out.println(y);
+        String str= y.toString();
+        System.out.println(str);
+    }
+}
+
+

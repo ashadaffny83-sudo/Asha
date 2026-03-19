@@ -1,0 +1,11 @@
+import java.util.ArrayList;
+public class Asha{
+    public static void main(String[] args){
+        Character character = 'D';
+        char value = character;
+        System.out.println(character+ " "+ value);
+        ArrayList<Integer>a1 = new ArrayList<Integer>();
+        a1.add(17);
+        System.out.println(a1.get(0));
+    }
+}

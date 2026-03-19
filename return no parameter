@@ -1,0 +1,12 @@
+public class Asha{
+    int msg(){
+        int C =10+30;
+        return C;
+    }
+    public static void main(String[] args){
+        Asha s = new Asha();
+        int d=s.msg();
+        System.out.println(d);
+    }
+
+}

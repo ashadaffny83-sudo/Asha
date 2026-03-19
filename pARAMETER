@@ -1,0 +1,26 @@
+public class Asha{
+    int a = 10;
+    static int b = 20;
+    static int c = 30;
+    void m1(){
+        System.out.println("1st no.:" +a);
+        System.out.println("2nd no.:" +b);
+        System.out.println("3rd no.:" +c);
+
+    }
+    void multiply(){
+        System.out.println("1st no.:" +a);
+        System.out.println("2nd no.:" +b);
+        System.out.println("3rd no.:" +c);
+        int num = c * b;
+        System.out.println(num);
+    }
+    public static void main(String[] args){
+        Asha s =new Asha();
+        s.m1();
+        s.multiply();
+    }
+}
+
+
+

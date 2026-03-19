@@ -1,0 +1,16 @@
+import java.util.ArrayList;
+public class Asha{
+    public static void main(String[] args){
+        int number = 15;
+        Integer obj = Integer.valueOf(number);
+        System.out.println(number+ " " + obj);
+        char value = 'a';
+        Character obj1 = Character.valueOf(value);
+        System.out.println(value+ " " + obj1);
+        ArrayList<Integer>a1 = new ArrayList<Integer>();
+        a1.add(17);
+        a1.add(35);
+        System.out.println(a1.get(0));
+        System.out.println(a1.get(1));   
+    }
+}

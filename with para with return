@@ -1,0 +1,15 @@
+public class with_para_with_return{
+    int a = 10;
+    int b = 50;
+    int c;
+    int add(int a,int b){
+        System.out.println(c = a + b); 
+        return c;
+    }
+    public static void main(String[] args){
+        with_para_with_return s = new with_para_with_return();
+        int d=s.add(s.a, s.b);
+        System.out.println(d);
+    }
+
+}
